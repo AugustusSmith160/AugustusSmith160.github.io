@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c30">
+  <meta name="description" content="Gus Smith — Mechanical Engineering Portfolio">
+  <title>Gus Smith | Mechanical Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#home"><span>GS</span><b>GUS SMITH</b></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav" id="nav">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+    <a href="#experience">Experience</a><a href="#contact">Contact</a>
+    <a class="nav-resume" href="assets/resume.pdf" target="_blank">Resume ↗</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <div class="eyebrow"><span class="status-dot"></span> MECHANICAL ENGINEER <span class="eyebrow-line"></span> PORTFOLIO</div>
+      <h1>Gus Smith<br><em>Engineering ideas into practical solutions.</em></h1>
+      <p class="hero-copy">I’m a mechanical engineer interested in thoughtful design, technical problem-solving, and turning concepts into reliable, real-world solutions. Explore selected projects, technical skills, and experience below.</p>
+      <div class="hero-actions">
+        <a class="button button-light" href="#projects">Explore projects ↓</a>
+        <a class="button button-outline" href="assets/resume.pdf" target="_blank">↓ Download resume</a>
+      </div>
+      <div class="hero-meta"><span>⚙ DESIGN & DEVELOPMENT</span><span>◇ ANALYSIS & INNOVATION</span><span>YOUR CITY, STATE</span></div>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-label"><span>ENGINEERING / 001</span><span>ISOMETRIC STUDY</span></div>
+      <img src="assets/hero-engineering.svg" alt="Technical mechanical engineering illustration">
+      <div class="visual-caption"><span>FIG. 01</span><span>DESIGN / ANALYZE / BUILD</span></div>
+    </div>
+    <a class="scroll-cue" href="#about">SCROLL TO EXPLORE ↓</a>
+  </section>
+
+  <section class="intro-strip">
+    <span class="section-index">01 / PROFILE</span>
+    <p>Curiosity drives better questions.<br><strong>Engineering turns those questions into solutions.</strong></p>
+    <span class="strip-mark">GS—ME</span>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-heading"><span class="section-index">02 / A LITTLE ABOUT ME</span><h2>Engineering with purpose.</h2></div>
+    <div class="about-grid">
+      <p class="about-lead">Write a personal introduction here. Explain Gus’s engineering interests, the kinds of problems he enjoys solving, and what opportunities he is pursuing. Keep this accurate and personal.</p>
+      <div class="about-aside">
+        <div class="aside-line"><span>FOCUS</span><b>Design · Analysis · Development</b></div>
+        <div class="aside-line"><span>LOCATION</span><b>YOUR CITY, STATE</b></div>
+        <div class="aside-line"><span>STATUS</span><b>Open to engineering opportunities</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section projects-section" id="projects">
+    <div class="section-heading"><span class="section-index">03 / SELECTED WORK</span><h2>Projects & engineering work.</h2></div>
+    <div class="section-intro-row"><p>A selection of design challenges, technical explorations, and hands-on work. Select a project to learn more.</p><span id="projectCount">03 PROJECTS</span></div>
+    <div class="project-grid" id="projectGrid"></div>
+  </section>
+
+  <section class="skills-band" id="skills">
+    <div class="section skills-inner">
+      <div class="section-heading light"><span class="section-index">04 / TOOLS & CAPABILITIES</span><h2>Technical toolkit.</h2></div>
+      <p class="skills-intro">A practical mix of engineering fundamentals, design tools, and technical methods.</p>
+      <div class="skills-grid" id="skillsGrid"></div>
+      <p class="skills-note">Replace this sample list with skills Gus can confidently demonstrate and discuss.</p>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="section-heading"><span class="section-index">05 / BACKGROUND</span><h2>Education & experience.</h2></div>
+    <div class="timeline" id="experienceList"></div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="contact-grid">
+      <div><span class="eyebrow"><span class="status-dot"></span> 06 / GET IN TOUCH</span><h2>Have a project<br>or opportunity?</h2><p>I'm always interested in connecting with people working on challenging engineering problems.</p></div>
+      <div class="contact-links" id="contactLinks"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="brand footer-brand" href="#home"><span>GS</span><b>GUS SMITH</b></a>
+  <span>MECHANICAL ENGINEERING PORTFOLIO</span><a href="#home">BACK TO TOP ↑</a>
+  <small>© <span id="year"></span> Gus Smith. All rights reserved.</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
